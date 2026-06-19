@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/LOGO.png">
+    <meta name="description" content="Elephant Fence Habarana - A premium nature-focused boutique villa/hotel in Habarana, Sri Lanka. Experience unmatched Sri Lankan hospitality.">
+    <title>Elephant Fence Habarana | Where Luxury Meets the Wild</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons (Lucide Icons) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/LOGO.png" alt="Elephant Fence Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="logo-text" style="display:none;">Elephant Fence</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#accommodation">Accommodation</a>
+                <a href="#dining">Dining</a>
+                <a href="#experiences">Experiences</a>
+            </div>
+            <a href="#contact" class="btn btn-primary nav-cta">Book Now</a>
+            <button class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#accommodation" class="mobile-link">Accommodation</a>
+            <a href="#dining" class="mobile-link">Dining</a>
+            <a href="#experiences" class="mobile-link">Experiences</a>
+            <a href="#contact" class="btn btn-primary mobile-cta">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- HERO IMAGE SLIDER -->
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('images/710994757.jpg');"></div>
+            <div class="slide" style="background-image: url('Sri_Lankan_elephant_near_Habarana,_Sri_Lanka.jpg');"></div>
+            <div class="slide" style="background-image: url('images/742946525.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-headline">Where Luxury Meets the Wild</h1>
+            <p class="hero-subheadline">Experience unmatched Sri Lankan hospitality, pristine modern comfort, and peaceful jungle views right from your private sanctuary in Habarana.</p>
+            <a href="#contact" class="btn btn-primary hero-btn">Check Availability</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content fade-up">
+                    <span class="section-subtitle">Our Sanctuary</span>
+                    <h2 class="section-title">A Tranquil Escape</h2>
+                    <p>Nestled just 1.4 miles from the center of Habarana and safely bordering the wild jungle edge, Elephant Fence Habarana offers a tranquil escape.</p>
+                    <p>Perfectly situated for explorers, we are located just 12 km from historic Sigiriya Rock and 14 km from Pidurangala Rock.</p>
+                    <p><strong>Nature's Spectacle:</strong> Visitors can safely watch wild elephants roaming near the hotel from a safe distance, right from our property grounds.</p>
+                </div>
+                <div class="about-images fade-up">
+                    <!-- ABOUT IMAGES -->
+                    <div class="about-img-wrapper img-1 image-placeholder" data-placeholder="Garden View">
+                        <img src="images/771913398.jpg" alt="Garden View" class="about-img">
+                    </div>
+                    <div class="about-img-wrapper img-2 image-placeholder" data-placeholder="Elephants Nearby">
+                        <img src="elephents.jpg" alt="Elephants Nearby" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodation & Amenities Section -->
+    <section class="accommodation section bg-sand bg-pattern" id="accommodation">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-subtitle">Stay With Us</span>
+                <h2 class="section-title">Accommodation & Amenities</h2>
+            </div>
+            
+            <div class="amenities-grid">
+                <!-- Card 1: Room -->
+                <div class="feature-card fade-up">
+                    <div class="card-img-wrapper image-placeholder" data-placeholder="Bedroom Placeholder">
+                        <img src="images/642434712.jpg" alt="Bedroom" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i data-lucide="bed-double"></i></div>
+                        <h3>Double Rooms with Extra Beds</h3>
+                        <p>180 sq. ft. modern bungalows featuring plush bedding, air conditioning, private entrances, patios, and tea/coffee makers.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Pool -->
+                <div class="feature-card fade-up">
+                    <div class="card-img-wrapper image-placeholder" data-placeholder="Pool Placeholder">
+                        <img src="images/772673896.jpg" alt="Pool" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i data-lucide="waves"></i></div>
+                        <h3>The Infinity Pool</h3>
+                        <p>A stunning outdoor swimming pool and sun terrace surrounded by lush nature.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Facilities -->
+                <div class="feature-card fade-up">
+                    <div class="card-img-wrapper image-placeholder" data-placeholder="Pool Placeholder">
+                        <img src="images/742949723.jpg" alt="Pool" class="card-img">
+                        <!-- Decorative background for facilities card -->
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i data-lucide="sparkles"></i></div>
+                        <h3>Premium Facilities</h3>
+                        <ul class="facility-list">
+                            <li><i data-lucide="bath"></i> Hot Tub & Jacuzzi</li>
+                            <li><i data-lucide="cloud"></i> Open-air bath</li>
+                            <li><i data-lucide="flame"></i> Outdoor fireplace</li>
+                            <li><i data-lucide="wifi"></i> Free High-Speed Wi-Fi (10/10)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section -->
+    <section class="dining section" id="dining">
+        <div class="container">
+            <div class="dining-grid">
+                <div class="dining-image-col fade-up">
+                    <!-- DINING IMAGE -->
+                    <div class="dining-img-wrapper image-placeholder" data-placeholder="Food / Dining Placeholder">
+                        <img src="images/742948997.jpg" alt="Dining" class="dining-img">
+                    </div>
+                </div>
+                <div class="dining-content fade-up">
+                    <span class="section-subtitle">Culinary Journey</span>
+                    <h2 class="section-title">Authentic Sri Lankan Dining</h2>
+                    <p>Savor the taste of tradition at the Elephant Fence Restaurant. From our legendary, highly-rated complementary authentic Sri Lankan breakfasts to local specialties and outdoor BBQ grills under the stars.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-subtitle">Our Property</span>
+                <h2 class="section-title">Photo Gallery</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item fade-up"><img src="images/642434712.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/710994757.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742946525.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742946942.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742947622.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742947929.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742948322.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742948997.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742949723.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742949809.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/742960481.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/771913376.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/771913398.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/772673896.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/820687091.jpg" alt="Gallery Image" class="gallery-img"></div>
+                <div class="gallery-item fade-up"><img src="images/820687589.jpg" alt="Gallery Image" class="gallery-img"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section bg-sand bg-pattern" id="reviews">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-subtitle">Guest Testimonials</span>
+                <h2 class="section-title">Verified Guest Reviews</h2>
+            </div>
+            
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card fade-up">
+                    <div class="review-stars">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="review-text">"Beautiful big room with a mini bar and lovely comfy bed. The staff were very friendly and went out their way to help us out. Very close to the train station and elephant tours. The surroundings were beautiful and the room was absolutely pristine."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://flagcdn.com/w80/gb.png" alt="UK Flag" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;"></div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Lauren</span>
+                            <span class="reviewer-location">United Kingdom</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card fade-up">
+                    <div class="review-stars">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="review-text">"Excellent Sri Lankan food, hospitality and calm location with elephant fence face to jungle."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://flagcdn.com/w80/lk.png" alt="Sri Lanka Flag" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;"></div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Nalin</span>
+                            <span class="reviewer-location">Sri Lanka</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card fade-up">
+                    <div class="review-stars">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="review-text">"Had a great stay, very peaceful location. The place is very well maintained, they have their own restaurant with delicious food. Complementary authentic srilanka breakfast served was fab."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://flagcdn.com/w80/in.png" alt="India Flag" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;"></div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Reddy</span>
+                            <span class="reviewer-location">India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section class="experiences section" id="experiences">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-subtitle">Discover</span>
+                <h2 class="section-title">Curated Adventures</h2>
+                <p class="section-desc">Explore the wonders of Habarana and beyond with our tailored local experiences.</p>
+            </div>
+            
+            <div class="tags-container fade-up">
+                <div class="experience-tag">
+                    <i data-lucide="camera"></i>
+                    <span>Elephant Safaris & Wildlife Tours</span>
+                </div>
+                <div class="experience-tag">
+                    <i data-lucide="bike"></i>
+                    <span>Cycling & Bike Tours</span>
+                </div>
+                <div class="experience-tag">
+                    <i data-lucide="mountain"></i>
+                    <span>Guided Hiking to Sigiriya & Pidurangala</span>
+                </div>
+                <div class="experience-tag">
+                    <i data-lucide="music"></i>
+                    <span>Cultural Cooking Classes & Live Music</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer class="footer bg-green" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <img src="images/LOGO.png" alt="Elephant Fence Logo" class="footer-logo">
+                 
+                    <p class="address">
+                        <i data-lucide="map-pin"></i>
+                        Habarana, Sri Lanka (Near Kadahatha Wawa Lake)
+                    </p>
+                    <div class="footer-note">
+                        <i data-lucide="info"></i>
+                        <span>Pets are not allowed. Perfect for serene family stays and nature lovers.</span>
+                    </div>
+                </div>
+                
+                <div class="footer-booking-links">
+                    <h3>Book Your Stay</h3>
+                    <p class="booking-desc">Find us on your favorite platform for instant confirmation:</p>
+                    <div class="booking-buttons">
+                        <a href="https://www.booking.com/hotel/lk/elephant-fence-habarana.en-gb.html?" target="_blank" rel="noopener noreferrer" class="btn btn-booking">Booking.com</a>
+                        <a href="https://www.agoda.com/elephant-fence-habarana/hotel/polonnaruwa-lk.html?cid=1844104&ds=GcTZYjJKYMOcEQoM" target="_blank" rel="noopener noreferrer" class="btn btn-agoda">Agoda</a>
+                        <a href="https://www.airbnb.com/rooms/1341701065501703996?source_impression_id=p3_1781881365_P3LrNJT_opOdJMvn" target="_blank" rel="noopener noreferrer" class="btn btn-airbnb">Airbnb</a>
+                        <a href="https://www.tripadvisor.com/Hotel_Review-g13531581-d32873465-Reviews-Elephant_Fence_Habarana-Moragaswewa_North_Central_Province.html" target="_blank" rel="noopener noreferrer" class="btn btn-tripadvisor">TripAdvisor</a>
+                    </div>
+                    
+                    <h3 class="social-heading">Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/elephantfencehabarana.lk" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-logo">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28"><path fill="#1877F2" d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0 -48-48z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/elephantfencehabarana/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-logo">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28">
+                                <defs>
+                                    <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#fd5949" />
+                                        <stop offset="50%" stop-color="#d6249f" />
+                                        <stop offset="100%" stop-color="#285AEB" />
+                                    </linearGradient>
+                                </defs>
+                                <path fill="url(#ig-grad)" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12.2 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Elephant Fence Habarana. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close"><i data-lucide="x"></i></span>
+        <button class="lightbox-prev"><i data-lucide="chevron-left"></i></button>
+        <img class="lightbox-content" id="lightbox-img">
+        <button class="lightbox-next"><i data-lucide="chevron-right"></i></button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
